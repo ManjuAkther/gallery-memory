@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filterable Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="gallery-title">Filterable Gallery</h1>
+
+    <!-- Filter Buttons -->
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-target="all">All</button>
+        <button class="filter-btn" data-target="flower">Flower</button>
+        <button class="filter-btn" data-target="food">Food</button>
+        <button class="filter-btn" data-target="travel">Travel</button>
+        <button class="filter-btn" data-target="others">Others</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery-container">
+
+        <!-- FLOWER -->
+        <div class="gallery-item" data-category="flower">
+            <img src="images/Flower/pexels-george-dolgikh-551816-2072162.jpg" alt="Flower" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+        <div class="gallery-item" data-category="flower">
+            <img src="images/Flower/pexels-kpaukshtite-704752.jpg" alt="Flower" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+        <div class="gallery-item" data-category="flower">
+            <img src="images/Flower/pexels-nietjuhart-776652.jpg" alt="Flower" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+        <div class="gallery-item" data-category="flower">
+            <img src="images/Flower/pexels-pixabay-46216.jpg" alt="Flower" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+     
+
+        <!-- FOOD -->
+        <div class="gallery-item" data-category="food">
+            <img src="images/Food/20250307_163403.jpg" alt="Food" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+        <div class="gallery-item" data-category="food">
+            <img src="images/Food/Screenshot 2026-01-23 123403.png" alt="Food" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+        <div class="gallery-item" data-category="food">
+            <img src="images/Food/Screenshot 2026-01-23 123540.png" alt="Food" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+        <div class="gallery-item" data-category="food">
+            <img src="images/Food/Screenshot 2026-05-23 210342.png" alt="Food" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+
+        <!-- TRAVEL -->
+        <div class="gallery-item" data-category="travel">
+            <img src="images/Travel/pexels-quang-nguyen-vinh-222549-2178175.jpg" alt="Travel" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+        <div class="gallery-item" data-category="travel">
+            <img src="images/Travel/Screenshot 2026-01-08 191942.png" alt="Travel" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+        <div class="gallery-item" data-category="travel">
+            <img src="images/Travel/Screenshot 2026-01-08 192018.png" alt="Travel" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+        <div class="gallery-item" data-category="travel">
+            <img src="images/Travel/vecteezy_ai-generated-photo-of-beautiful-scene-in-forest-winding_37982477.jpg" alt="Travel" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+     
+        <!-- OTHERS -->
+     <div class="gallery-item" data-category="others">
+            <img src="images/Others/pexels-enginakyurt-1451040.jpg" alt="Others" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+ <div class="gallery-item" data-category="others">
+            <img src="images/Others/pexels-coralbellestudios-811572.jpg" alt="Others" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+        <div class="gallery-item" data-category="others">
+            <img src="images/Others/Screenshot 2026-06-27 204423.png" alt="Others" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+        <div class="gallery-item" data-category="others">
+            <img src="images/Others/Screenshot 2026-07-01 210338.png" alt="Others" class="gallery-img">
+            <button class="more-btn">&#8942;</button>
+        </div>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+
+        <button class="nav-btn prev-btn">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Preview">
+        </div>
+
+        <button class="nav-btn next-btn">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
